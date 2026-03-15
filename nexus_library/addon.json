@@ -1,0 +1,13 @@
+{
+  "title": "Nexus Library",
+  "type": "ServerContent",
+  "tags": [
+    "fun",
+    "roleplay"
+  ],
+  "ignore": [
+    "*.txt",
+    "documentation/*",
+    "*.git/*"
+  ]
+}
